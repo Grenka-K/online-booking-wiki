@@ -1,14 +1,6 @@
 # ✂️ АС «Онлайн-запись в парикмахерской»
 
-<p>
-  <a href="../../wiki">
-    <img src="https://img.shields.io/badge/БАЗА_ЗНАНИЙ-ОТКРЫТЬ_WIKI-blueviolet?logo=github&logoColor=white&style=for-the-badge" height="38" alt="База знаний">
-  </a>
-  &nbsp;&nbsp;
-  <a href="./docs">
-    <img src="https://img.shields.io/badge/📁_Документация-docs-success?style=for-the-badge" height="38" alt="Документация">
-  </a>
-</p>
+<p><a href="https://github.com/Grenka-K/online-booking-wiki/wiki"><img src="https://img.shields.io/badge/БАЗА_ЗНАНИЙ-ОТКРЫТЬ_WIKI-blueviolet?logo=github&logoColor=white&style=for-the-badge" height="38" alt="База знаний"></a>&nbsp;&nbsp;&nbsp;<a href="./docs"><img src="https://img.shields.io/badge/📁_Документация-docs-success?style=for-the-badge" height="38" alt="Документация"></a></p>
 
 ## 💡 О проекте
 
